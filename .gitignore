@@ -73,3 +73,7 @@
 *~
 *.bak
 .Trash*
+
+# Nur lokal: Video-Bau und Testspiele (wie bei der Klausuruhr nur Labor und Apps online)
+Video-Bau/
+Testspiele/
