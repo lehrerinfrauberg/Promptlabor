@@ -46,7 +46,7 @@ codesign --force --deep -s - "$APP"
 
 mkdir -p "$OUT"
 rm -f "$OUT/Promptlabor-Mac.zip"
-ditto -c -k --keepParent "$APP" "$OUT/Promptlabor-Mac.zip"
+ditto -c -k --norsrc --noextattr --keepParent "$APP" "$OUT/Promptlabor-Mac.zip"
 
 # --- Windows-Paket ---
 WIN="$TMP/Promptlabor"
