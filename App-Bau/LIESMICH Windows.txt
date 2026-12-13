@@ -1,0 +1,14 @@
+PROMPTLABOR – Windows
+
+1. Den ganzen Ordner "Promptlabor" an einen festen Ort kopieren
+   (z. B. Dokumente). Nicht direkt aus der ZIP-Datei heraus starten!
+2. Doppelklick auf "Promptlabor starten.cmd".
+   Das Labor öffnet sich als eigenes Fenster ohne Adressleiste,
+   immer in der aktuellen Version.
+3. Für eine Verknüpfung auf dem Desktop: Rechtsklick auf
+   "Promptlabor starten.cmd" > "Senden an" > "Desktop (Verknüpfung erstellen)".
+
+Ohne Internet oder falls der Starter blockiert wird: "index.html"
+doppelklicken. Dann öffnet sich die mitgelieferte Fassung im Browser.
+
+Gespeicherte Prompts bleiben nur auf diesem PC.

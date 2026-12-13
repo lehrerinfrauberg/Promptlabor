@@ -1,0 +1,75 @@
+# ------------------------------------------------------------
+# Datenschutz: Diese Dateien und Ordner kommen NIE ins Repository.
+# (Groß-/Kleinschreibung spielt auf dem Mac keine Rolle.)
+# ------------------------------------------------------------
+
+# Ordner mit Noten, Schülerdaten, Fotos, Protokollen
+**/Noten/
+**/Noten*/
+**/Notentool*/
+**/Klassenliste*/
+**/Kursliste*/
+**/Schueler*/
+**/Schüler*/
+**/SuS*/
+**/Protokoll*/
+**/Korrektur*/
+**/Klausuren*/
+**/Fotos/
+**/Bilder/
+**/Privat/
+
+# Dateien, deren Name auf Noten oder Schülerdaten hinweist
+*Noten*
+*Klassenliste*
+*Kursliste*
+*Schuelerliste*
+*Schülerliste*
+*Teilnehmer*
+*Protokoll*
+*Gutachten*
+*Zeugnis*
+
+# Tabellen (typisch für Noten)
+*.xlsx
+*.xlsm
+*.xls
+*.xltx
+*.csv
+*.tsv
+*.numbers
+*.ods
+
+# Dokumente (Klausuren, Erwartungshorizonte, Lehrpläne …)
+*.docx
+*.doc
+*.dotx
+*.pdf
+*.pptx
+*.ppt
+*.pages
+*.key
+*.odt
+*.one
+
+# Fotos und Videos
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.heif
+*.gif
+*.tif
+*.tiff
+*.bmp
+*.webp
+*.mov
+*.mp4
+*.m4v
+
+# Mac-Systemdateien und Sicherungskopien
+.DS_Store
+._*
+*~
+*.bak
+.Trash*
